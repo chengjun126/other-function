@@ -1,0 +1,24 @@
+plugins {
+    id 'java'
+}
+
+group 'com.cj'
+version '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+//def jarFile = 'D:/IdeaProjects/resources/other-function/gradle-jar';
+def jarFile = '/gradle-jar';
+
+dependencies {
+
+    compile fileTree(dir: jarFile, include: ['*.jar'])
+
+//    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.8.1'
+//    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.8.1'
+}
+
+test {
+    useJUnitPlatform()
+}

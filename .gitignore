@@ -1,0 +1,34 @@
+# 编译输出目录
+target/
+build/
+
+# 字节码文件
+*.class
+
+# 日志文件
+*.log
+
+# 包文件
+#*.jar
+*.war
+*.ear
+
+# 虚拟机崩溃日志
+hs_err_pid*
+
+# 工作区元数据（IDE 相关）
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+out/
+
+# Eclipse workspace metadata (should not be in project!)
+.metadata/
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar  # 确保 wrapper jar 不被忽略（其实默认不会被忽略，但可显式保留）
+
+*.hprof
